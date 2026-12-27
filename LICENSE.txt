@@ -1,0 +1,26 @@
+End-User License Agreement (EULA) — 同窗 Huddle v0.2.0
+本产品由乐斯拉工作室开发 Originally developed by Netzilla Studio
+Website: https://netzillastudio.com/huddle/
+
+1. Editions / 版本授权
+   - Free Edition ($0): Free for personal and commercial use with 1 project
+     channel and up to 3 concurrently enabled AI agents, including PM
+     decision highlights, one-click Yes/No quick-confirm buttons, manual
+     model/effort override, local Skills, themes, ZH/EN UI, and Markdown export.
+   - Pro Edition (One-Time License Key): Unlocks unlimited project channels,
+     unlimited enabled AI agents, custom team logo upload, Tool Plugins & MCP
+     JSON import, Self-Iteration Workshop (Playbook snapshots/rollback, custom
+     routing rules, Safe Custom CSS), and Sanitized Team Blueprint export/import.
+     Keys are verified 100% offline using Ed25519 cryptography.
+
+2. Proprietary Code & Restrictions / 闭源与知识产权
+   - Core compiled binaries (.pyd), encrypted UI assets, and attribution guards
+     are proprietary intellectual property of Netzilla Studio.
+   - You may NOT decompile, reverse-engineer, redistribute modified binaries,
+     or remove/obscure the Netzilla Studio copyright attribution.
+   - Your own chat logs, Team Playbook, Skills, Plugins, and Blueprints remain
+     100% yours and stay stored locally on your machine.
+
+3. Disclaimer / 免责声明
+   - Provided "AS IS" without warranty. You are responsible for the API keys,
+     local CLI permissions, and commands executed by AI agents in your workspace.
