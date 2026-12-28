@@ -13,6 +13,7 @@
 ## Official Download & Stores (Windows 10 / 11 · x64)
 
 - **itch.io (Global · Free Download + `$29` Lifetime Pro Key)**: https://netzilla1130.itch.io/huddle
+- **Gumroad ($29 lifetime Pro, key emailed within 12 hours)**: https://xilingren.gumroad.com/l/huddle-pro
 - **Official Store Hub / 国内及海外全渠道入口**: https://netzillastudio.com/huddle/
 - **Latest Release Notes & Checksums**: [`v0.2.2`](https://github.com/netzilla1130/huddle-releases/releases/latest)
 - **SHA-256 (`Huddle-v0.2.2-win64.zip`, `273.1 MB`)**: `7c7da4edcccb600e13ad156fdf6d76d31ed5279fb4571d85aa845893950ea9a3`
@@ -42,7 +43,7 @@ Get-FileHash .\Huddle-v0.2.2-win64.zip -Algorithm SHA256
 
 ## Editions
 - **Free**: Download & run right away from [itch.io](https://netzilla1130.itch.io/huddle) — no account required.
-- **Pro (Lifetime)**: Available via [itch.io](https://netzilla1130.itch.io/huddle) · [Official Store Hub](https://netzillastudio.com/huddle/#pricing) (面包多 CN / Gumroad Global / Microsoft Store rolling out).
+- **Pro (Lifetime)**: Available via [itch.io](https://netzilla1130.itch.io/huddle) · [Gumroad](https://xilingren.gumroad.com/l/huddle-pro) · [Official Store Hub](https://netzillastudio.com/huddle/#pricing).
 
 ## Feedback & Bug Reports
 Please open an [Issue](https://github.com/netzilla1130/huddle-releases/issues) with your `Huddle.exe --version` output and steps to reproduce.
