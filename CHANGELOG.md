@@ -1,5 +1,21 @@
 # Changelog — 同窗 Huddle
 
+## v0.2.1 (2026-12-27)
+- **Unified Yes / No (`是 / 否`) Batch Decision Controls**: Replaced consent
+  variants with compact `[ 是 | 否 ]` (`[ Yes | No ]`) segmented buttons.
+  Single items send in one click; multi-item PM proposals batch cleanly with
+  one-click `全选是并发送` (`Approve All & Send`), centered objection input modal
+  for `否` (with quick-pick alternative chips and Enter-to-save), and
+  `发送已选 (k/N)` so you never mis-send half-finished choices.
+- **Right-Aligned Admin Chat & Comic Speech Bubbles**: Admin messages now
+  align to the right (WeChat style) with geometric comic dialogue tails
+  connecting every avatar and bubble across Light / Warm / Dark themes.
+- **Custom & AI Self-Set Avatars (Free)**: Upload images or pick emoji+color
+  presets for yourself and every AI member (click any avatar directly), plus
+  let unlocked AI agents set their own avatar via `[SET_AVATAR: ...]`
+  (emoji, local image path, or server-sanitized inline SVG).
+- **EN Header Polish**: Wider room-title protection at 1440px in English UI.
+
 ## v0.2.0 (2026-12-27)
 - **PM Yes/No Quick-Confirm Buttons**: Automatic inline one-click confirm buttons
   (`同意 / 行 / 好 / 可以` in Chinese, `Approve / OK` in English) after PM
