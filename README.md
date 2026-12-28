@@ -1,20 +1,24 @@
 # 同窗 Huddle — Local Multi-Agent AI Team Desktop Studio
 
 > **Put Claude Code, Codex, Antigravity, DeepSeek, Qwen, Ollama & Custom CLIs into one structured local AI team chat.**  
-> **Official Website / 官网下载**: https://netzillastudio.com/huddle/
+> **Official Store Hub / 官网与商店入口**: https://netzillastudio.com/huddle/  
+> **Download on itch.io (Free Demo + Pro)**: https://netzilla1130.itch.io/huddle
 
-*This is the official **release distribution & issue tracker** repository for 同窗 (Huddle). Core binaries and encrypted assets are closed-source proprietary software of Netzilla Studio.*
+*This is the official **release notes, checksums & issue tracker** repository for 同窗 (Huddle). Core binaries and encrypted assets are closed-source proprietary software of Netzilla Studio.*
 
 ![Huddle v0.2.1 Batch Yes/No Decisions](screenshots/01_zh_yesno_batch_ready.png)
 ![Huddle v0.2.1 Right-Aligned Admin & Custom Avatars](screenshots/03_right_admin_comic_avatars.png)
 ![Huddle v0.2.1 English UI](screenshots/04_en_light_1440.png)
 
-## Download (Windows x64)
-- **Latest Release**: `v0.2.1` — [Download `Huddle-v0.2.1-win64.zip`](https://dl.netzillastudio.com/huddle/Huddle-v0.2.1-win64.zip) (`273.1 MB`) · [GitHub Releases Mirror](https://github.com/netzilla1130/huddle-releases/releases/latest)
-- **SHA-256**: `c702e9c159533c6256d0d1091d9dac947281b2363cd975ea5331d860b6ac52ef`
+## Official Download & Stores (Windows 10 / 11 · x64)
+
+- **itch.io (Global · Free Download + `$29` Lifetime Pro Key)**: https://netzilla1130.itch.io/huddle
+- **Official Store Hub / 国内及海外全渠道入口**: https://netzillastudio.com/huddle/
+- **Latest Release Notes & Checksums**: [`v0.2.1`](https://github.com/netzilla1130/huddle-releases/releases/latest)
+- **SHA-256 (`Huddle-v0.2.1-win64.zip`, `273.1 MB`)**: `c702e9c159533c6256d0d1091d9dac947281b2363cd975ea5331d860b6ac52ef`
 
 ```powershell
-# Verify integrity on Windows PowerShell
+# Verify downloaded archive integrity on Windows PowerShell
 Get-FileHash .\Huddle-v0.2.1-win64.zip -Algorithm SHA256
 ```
 
@@ -31,11 +35,11 @@ Get-FileHash .\Huddle-v0.2.1-win64.zip -Algorithm SHA256
 - **Free Edition + Offline Ed25519 Pro License**: Generous Free edition forever (`1` channel, up to `3` editable/swappable active agents, full batch Yes/No + custom avatars); one-time offline Pro key unlocks unlimited channels, unlimited agents, custom team logo, Tool Plugins & MCP JSON import, Self-Iteration Workshop, and sanitized Team Blueprints.
 
 ## Editions
-- **Free**: Download & run right away — no account required.
-- **Pro (Lifetime)**: Available via [Official Website](https://netzillastudio.com/huddle/) · [面包多 (CN)](https://netzillastudio.com/huddle/#buy-cn) · [Gumroad (Global)](https://netzillastudio.com/huddle/#buy-global) · [itch.io](https://netzillastudio.com/huddle/#buy-itch).
+- **Free**: Download & run right away from [itch.io](https://netzilla1130.itch.io/huddle) — no account required.
+- **Pro (Lifetime)**: Available via [itch.io](https://netzilla1130.itch.io/huddle) · [Official Store Hub](https://netzillastudio.com/huddle/#pricing) (面包多 CN / Gumroad Global / Microsoft Store rolling out).
 
 ## Feedback & Bug Reports
-Please open an Issue in this repository with your `Huddle.exe --version` output and steps to reproduce.
+Please open an [Issue](https://github.com/netzilla1130/huddle-releases/issues) with your `Huddle.exe --version` output and steps to reproduce.
 
 ---
 **本产品由乐斯拉工作室开发 · Originally developed by Netzilla Studio**
