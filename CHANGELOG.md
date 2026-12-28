@@ -1,5 +1,11 @@
 # Changelog — 同窗 Huddle
 
+## v0.2.2 (2026-12-28)
+- Fixed desktop avatar uploads, emoji changes, locking and reset for admins and AI members.
+  The app now shows readable upload errors and keeps browser administrator checks in place.
+- Huddle can check for updates on startup and open your original download channel.
+  Click the version in the sidebar to check manually or turn off automatic checks.
+
 ## v0.2.1 (2026-12-27)
 - **Unified Yes / No (`是 / 否`) Batch Decision Controls**: Replaced consent
   variants with compact `[ 是 | 否 ]` (`[ Yes | No ]`) segmented buttons.
