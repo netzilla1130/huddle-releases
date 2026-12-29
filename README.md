@@ -15,18 +15,20 @@
 - **itch.io (Global · Free Download + `$29` Lifetime Pro Key)**: https://netzilla1130.itch.io/huddle
 - **Gumroad ($29 lifetime Pro, key emailed within 12 hours)**: https://xilingren.gumroad.com/l/huddle-pro
 - **Official Store Hub / 国内及海外全渠道入口**: https://netzillastudio.com/huddle/
-- **Latest Release Notes & Checksums**: [`v0.2.2`](https://github.com/netzilla1130/huddle-releases/releases/latest)
-- **SHA-256 (`Huddle-v0.2.2-win64.zip`, `273.1 MB`)**: `7c7da4edcccb600e13ad156fdf6d76d31ed5279fb4571d85aa845893950ea9a3`
+- **Latest Release Notes & Checksums**: [`v0.2.3`](https://github.com/netzilla1130/huddle-releases/releases/latest)
+- **SHA-256 (`Huddle-v0.2.3-win64.zip`, `273.3 MB`)**: `a03de3d362fb1d8b6c163e5efecb31d88b9a76f6f681ff23b17897179d24bb0a`
 
 ```powershell
 # Verify downloaded archive integrity on Windows PowerShell
-Get-FileHash .\Huddle-v0.2.2-win64.zip -Algorithm SHA256
+Get-FileHash .\Huddle-v0.2.3-win64.zip -Algorithm SHA256
 ```
 
-## What's New in v0.2.2
+## What's New in v0.2.3
 
-- Fixed desktop permissions for uploading, changing, locking and resetting admin and member avatars.
-- Click the version in the sidebar to check for updates, disable startup checks or visit your original download channel.
+- **New Pop-Art Comic App Icon**: Updated the official Huddle desktop icon, installer icon, favicon, and default brand mark.
+- **Desktop Pro License Activation Fix**: Fixed desktop administrator write interceptor permissions for `/api/license` and `/api/license/activate` so offline Pro activation and deactivation work smoothly inside the desktop window.
+- **One-Click Copy on Code Blocks**: Added a `Copy / 复制` button to every fenced code block without accidentally triggering the full-text report overlay.
+- **Adapter & Indexing Improvements**: Honored custom Codex CLI binary paths, custom MiniMax data directories for quota polling, and shallow-first Markdown indexing for project knowledge folders.
 - Before updating, close Huddle and back up `data/`. Keep your existing `data/` folder next to `Huddle.exe` to preserve settings and chats.
 
 ## Team features

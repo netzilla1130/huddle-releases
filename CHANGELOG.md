@@ -1,5 +1,18 @@
 # Changelog — 同窗 Huddle
 
+## v0.2.3 (2026-12-28)
+- **New Pop-Art Comic App Icon**: Updated the official Huddle desktop icon,
+  installer icon, favicon, and default brand mark to the new comic-bubble art.
+- **Desktop Pro License Activation Fix**: Allowed `/api/license` &
+  `/api/license/activate` through the desktop administrator write interceptor
+  so offline Pro license activation and deactivation work smoothly inside the
+  desktop window.
+- **One-Click Copy on Code Blocks**: Added a `复制 / Copy` button to every
+  fenced code block without accidentally triggering the full-text report view.
+- **Adapter & Indexing Improvements**: Honored custom Codex CLI binary paths,
+  custom MiniMax `adapter_opts` data directories for quota polling, and
+  shallow-first Markdown indexing for project knowledge folders.
+
 ## v0.2.2 (2026-12-28)
 - Fixed desktop avatar uploads, emoji changes, locking and reset for admins and AI members.
   The app now shows readable upload errors and keeps browser administrator checks in place.
