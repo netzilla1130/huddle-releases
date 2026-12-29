@@ -13,6 +13,7 @@
 ## Official Download & Stores (Windows 10 / 11 · x64)
 
 - **itch.io (Global · Free Download + `$29` Lifetime Pro Key)**: https://netzilla1130.itch.io/huddle
+- **Mianbaoduo / 面包多 (Mainland China · `¥128` Lifetime Pro, instant auto key delivery)**: https://mbd.pub/o/bread/YZaZm5dwZg==
 - **Gumroad ($29 lifetime Pro, key emailed within 12 hours)**: https://xilingren.gumroad.com/l/huddle-pro
 - **Official Store Hub / 国内及海外全渠道入口**: https://netzillastudio.com/huddle/
 - **Latest Release Notes & Checksums**: [`v0.2.3`](https://github.com/netzilla1130/huddle-releases/releases/latest)
