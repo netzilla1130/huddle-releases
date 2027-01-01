@@ -1,4 +1,14 @@
-# Changelog — 同窗 Huddle
+# Changelog — 与行 ZeerGen
+
+## v0.2.7 (2027-01-01)
+- **Product Rename**: Formerly Huddle. Your existing data and license keys still work. Keys starting with `ZEERGEN-PRO-` or `HUDDLE-PRO-` both activate Pro.
+- **Dictation & Read Aloud (Optional Pack)**: Local speech transcription (up to 45 s into draft, review before sending) and Read replies. Recognition and synthesis run on your PC; transcribed text still goes to the models you connect. Optional pack installs separately via `python install_voice.py` (Python 3.14 x64).
+- **Dictate & Auto-Send (Pro)**: Pause ~0.7 s to auto-send in Pro chat-type scene rooms, Keep as draft, and interrupt readout by speaking.
+- **Link / Import (Pro)**: Preview, import once, or stay continuously linked with up to 4 work channels (`#channelID` references).
+- **Approval Cards**: Numbered structured proposals with dependencies, mutually exclusive options, conflict blocking before submission, re-votes, and corrections (ZH/EN).
+- **Scene Rooms (Pro) & Preset Groups**: Nine scene templates; Product team preset in both editions, Friends / Study group / Life planning unlocked with Pro.
+- **Hud Emoji**: 60 inline stickers.
+- **More**: Channel Markdown export, channel leads with per-channel member names/roles, access controls for text-only API members, and improved CLI re-authorization prompts on network/login failures.
 
 ## v0.2.3 (2026-12-28)
 - **New Pop-Art Comic App Icon**: Updated the official Huddle desktop icon,

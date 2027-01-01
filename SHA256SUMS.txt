@@ -1,2 +1,2 @@
-a03de3d362fb1d8b6c163e5efecb31d88b9a76f6f681ff23b17897179d24bb0a  Huddle-v0.2.3-win64.zip
-78f4639d5e59e940596a3f85cd34dae9e8236d924924552bd5c34a092189c55c  Huddle-Setup-v0.2.3-msstore-x64.exe
+56671f8545f6c6a8df1a418dec36ad0007be5553db135dccc4e46a155a74e9aa  ZeerGen-Free-v0.2.7-win64.zip
+df896ebf01855b1998524d23089c5fa505b4e99a7794db6cdccee2a3cdb7d30e  ZeerGen-Pro-v0.2.7-win64.zip

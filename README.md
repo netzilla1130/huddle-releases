@@ -1,55 +1,68 @@
-# 同窗 Huddle — Local Multi-Agent AI Team Desktop Studio
+# 与行 ZeerGen — Local Multi-Agent AI Team Desktop Workspace
 
 > **Put Claude Code, Codex, Antigravity, DeepSeek, Qwen, Ollama & Custom CLIs into one structured local AI team chat.**  
-> **Official Store Hub / 官网与商店入口**: https://netzillastudio.com/huddle/  
-> **Download on itch.io (Free Demo + Pro)**: https://netzilla1130.itch.io/huddle
+> **Official Store Hub / 官网与商店入口**: https://netzillastudio.com/zeergen/  
+> **Download on itch.io (Free Edition + Pro)**: https://netzilla1130.itch.io/zeergen
 
-*This is the official **release notes, checksums & issue tracker** repository for 同窗 (Huddle). Core binaries and encrypted assets are closed-source proprietary software of Netzilla Studio.*
+*This is the official **release notes, checksums & issue tracker** repository for **与行 ZeerGen** (Formerly Huddle. Your existing data and license keys still work.). Core runtime binaries and encrypted UI assets are closed-source proprietary software of Netzilla Studio.*
 
-![Huddle Batch Yes/No Decisions](screenshots/01_zh_yesno_batch_ready.png)
-![Huddle Right-Aligned Admin & Custom Avatars](screenshots/03_right_admin_comic_avatars.png)
-![Huddle English UI](screenshots/04_en_light_1440.png)
+![ZeerGen v0.2.7 Dictation & Read Aloud](screenshots/zeergen-voice-v027.png)
+![ZeerGen v0.2.7 3-Member Product Team](screenshots/zeergen-team-v027.png)
+![ZeerGen v0.2.7 English UI](screenshots/zeergen-en-team-v027.png)
+![ZeerGen v0.2.7 Dark Mode](screenshots/zeergen-dark-v027.png)
 
-## Official Download & Stores (Windows 10 / 11 · x64)
+## Official Downloads & Stores (Windows 10 / 11 · x64)
 
-- **itch.io (Global · Free Download + `$29` Lifetime Pro Key)**: https://netzilla1130.itch.io/huddle
-- **Mianbaoduo / 面包多 (Mainland China · `¥128` Lifetime Pro, instant auto key delivery)**: https://mbd.pub/o/bread/YZaZm5dwZg==
-- **Gumroad ($29 lifetime Pro, key emailed within 12 hours)**: https://xilingren.gumroad.com/l/huddle-pro
-- **Official Store Hub / 国内及海外全渠道入口**: https://netzillastudio.com/huddle/
-- **Latest Release Notes & Checksums**: [`v0.2.3`](https://github.com/netzilla1130/huddle-releases/releases/latest)
-- **SHA-256 (`Huddle-v0.2.3-win64.zip`, `273.3 MB`)**: `a03de3d362fb1d8b6c163e5efecb31d88b9a76f6f681ff23b17897179d24bb0a`
+No binary installers are hosted in this repository. Get official packages from our stores:
+
+- **itch.io (Global · Free Download + Pro, `$9.90` through January 14, then `$19.90`)**: https://netzilla1130.itch.io/zeergen
+- **Mianbaoduo / 面包多 (Mainland China · Pro, `¥68` through January 14, then `¥128`, instant auto key delivery)**: https://mbd.pub/o/bread/YZaZm5dwZg==
+- **Gumroad (Pro, `$9.90` through January 14, then `$19.90`, key emailed within 12 hours)**: https://xilingren.gumroad.com/l/huddle-pro
+- **Official Store Hub / 国内及海外全渠道入口**: https://netzillastudio.com/zeergen/
+- **Latest Release Notes & Checksums**: [`v0.2.7`](https://github.com/netzilla1130/zeergen-releases/releases/latest)
+
+### SHA-256 Checksums (`v0.2.7`, Portable `.zip`, `234.9 MB`)
+- **Free (`ZeerGen-Free-v0.2.7-win64.zip`)**: `56671f8545f6c6a8df1a418dec36ad0007be5553db135dccc4e46a155a74e9aa`
+- **Pro (`ZeerGen-Pro-v0.2.7-win64.zip`)**: `df896ebf01855b1998524d23089c5fa505b4e99a7794db6cdccee2a3cdb7d30e`
 
 ```powershell
 # Verify downloaded archive integrity on Windows PowerShell
-Get-FileHash .\Huddle-v0.2.3-win64.zip -Algorithm SHA256
+Get-FileHash .\ZeerGen-Free-v0.2.7-win64.zip -Algorithm SHA256
+Get-FileHash .\ZeerGen-Pro-v0.2.7-win64.zip -Algorithm SHA256
 ```
 
-## What's New in v0.2.3
+Extract the ZIP and run `ZeerGen\ZeerGen.exe`. Before updating from an older build, close the app and back up your `data/` folder next to the executable. Keys starting with `ZEERGEN-PRO-` or `HUDDLE-PRO-` both activate Pro offline.
 
-- **New Pop-Art Comic App Icon**: Updated the official Huddle desktop icon, installer icon, favicon, and default brand mark.
-- **Desktop Pro License Activation Fix**: Fixed desktop administrator write interceptor permissions for `/api/license` and `/api/license/activate` so offline Pro activation and deactivation work smoothly inside the desktop window.
-- **One-Click Copy on Code Blocks**: Added a `Copy / 复制` button to every fenced code block without accidentally triggering the full-text report overlay.
-- **Adapter & Indexing Improvements**: Honored custom Codex CLI binary paths, custom MiniMax data directories for quota polling, and shallow-first Markdown indexing for project knowledge folders.
-- Before updating, close Huddle and back up `data/`. Keep your existing `data/` folder next to `Huddle.exe` to preserve settings and chats.
+## What's New in v0.2.7
 
-## Team features
-- **Unified `[Yes | No]` (`是 / 否`) Batch Decision Controls**: Single-item PM questions send immediately; multi-item lists stage every decision inline (clicking `No` opens a centered modal with Enter-to-save and one-click alternative option chips) and send one structured reply together — plus one-click **Approve All & Send**.
-- **WeChat-Style Right-Aligned Admin Chat & Comic Speech Tails**: Admin bubbles align right with crisp comic dialogue tails linking avatars to bubbles across Light, Warm, and Dark themes.
-- **Custom & AI Self-Set Avatars (Included in Free Edition)**: Click any avatar (or `More → Custom Avatars`) to upload PNG/JPG/WebP/GIF/SVG, pick Emoji+color presets, or lock an agent's avatar. Unlocked AI agents can self-set their own avatar via `[SET_AVATAR: ...]` (with strict server-side SVG XSS sanitization).
-- **Layout Polish**: Improved header readability at `1440px` EN and `1280×800` narrow viewports.
+- **Product Rename**: Now **ZeerGen (与行)**. Formerly Huddle. Your existing data and license keys still work.
+- **Dictation & Read Aloud (Optional Pack)**: Record up to 45 s, transcribe locally into your draft, review before sending, and enable Read replies. Recognition and synthesis run locally; transcribed text still goes to the models you connect. No real-time voice calls yet.
+- **Dictate & Auto-Send (Pro)**: Available in Pro chat-type scene rooms (pause ~0.7 s to auto-send, Keep as draft, interrupt readout by speaking).
+- **Link / Import (Pro)**: Preview another work channel's summaries, tasks, and profiles; import once or stay continuously linked (up to 4 sources).
+- **Approval Cards**: Structured numbered proposals with dependencies, mutually exclusive options, conflict blocking before sending, re-votes, and corrections (ZH/EN).
+- **Scene Rooms (Pro) & Preset Groups**: Nine scene templates; Product team preset in both editions; Friends, Study group, and Life planning unlocked with Pro.
+- **Hud Emoji**: 60 inline stickers.
+- **More**: Channel Markdown export, channel leads with member names/roles, and access controls for text-only API members.
 
-## Core Highlights
-- **PM-First Multi-Agent Orchestration**: One PM breaks down work, delegates to specialists, folds long outputs into report cards, and prevents file collisions with Resource Locks.
-- **Real-Time Admin Override**: Override any agent's model & thinking effort on the fly.
-- **BYOK & 100% Local**: Zero telemetry, portable `data/` folder, supports local CLIs + any OpenAI-compatible API.
-- **Free Edition + Offline Ed25519 Pro License**: Generous Free edition forever (`1` channel, up to `3` editable/swappable active agents, full batch Yes/No + custom avatars); one-time offline Pro key unlocks unlimited channels, unlimited agents, custom team logo, Tool Plugins & MCP JSON import, Self-Iteration Workshop, and sanitized Team Blueprints.
+## Free vs Pro (One-Time Lifetime License)
+- **Free (`$0` Forever)**: 1 work channel (with the Product team preset), up to 3 active AI members, full group chat, approval cards, Dictation & read aloud (optional pack: record, review, send), Hud emoji, 3 themes, ZH/EN UI, local Skills, Markdown export.
+- **Pro (New Year price `$9.90` / `¥68` through January 14, then `$19.90` / `¥128`)**: Unlimited channels, 9 scene rooms, Friends / Study group / Life planning preset groups, Dictate & auto-send, Link / Import (up to 4 sources), unlimited AI members, custom team logo upload, Tool Plugins (CLI, scripts, webhooks), Self-Iteration Workshop, and Team Blueprint export/import (saved API keys left out, preview before saving).
 
-## Editions
-- **Free**: Download & run right away from [itch.io](https://netzilla1130.itch.io/huddle) — no account required.
-- **Pro (Lifetime)**: Available via [itch.io](https://netzilla1130.itch.io/huddle) · [Gumroad](https://xilingren.gumroad.com/l/huddle-pro) · [Official Store Hub](https://netzillastudio.com/huddle/#pricing).
+## Privacy & Network
+ZeerGen keeps your chats and settings on your PC and talks directly to the AI services you connect. It also goes online for these:
+- **Update checks**: At startup it checks `dl.netzillastudio.com` for the latest version (sending only app version and store channel), and checks `registry.npmjs.org` (or `registry.npmmirror.com`) for new CLI tool versions at startup and about every six hours. If Claude Code is installed, ZeerGen runs it to read available models, and Claude Code connects to Anthropic on its own. One switch turns all of these off.
+- **Quota lookup (optional, off in new installs)**: Stays on if upgrading from an earlier version; can be toggled off above the member list. Reads local CLI sign-in credentials (such as Claude Code and Codex) and sends them only to their own official services to display remaining quota.
+- **Voice pack (optional)**: Downloads from Hugging Face and GitHub when you install it.
 
-## Feedback & Bug Reports
-Please open an [Issue](https://github.com/netzilla1130/huddle-releases/issues) with your `Huddle.exe --version` output and steps to reproduce.
+ZeerGen is not affiliated with Anthropic, OpenAI or Google. Product names belong to their owners.
+
+## Voice Pack Attribution
+Voice is optional and not bundled. With Python 3.14 x64 installed, quit ZeerGen and run `python install_voice.py` from the app folder, then restart.
+The optional voice pack uses [SenseVoiceSmall](https://huggingface.co/FunAudioLLM/SenseVoiceSmall) by FunAudioLLM / FunASR, Alibaba Group ([ONNX int8 conversion by csukuangfj](https://huggingface.co/csukuangfj/sherpa-onnx-sense-voice-zh-en-ja-ko-yue-2024-07-17), [FunASR Model License v1.1](https://github.com/QwenAudio/SenseVoice/blob/main/MODEL_LICENSE.md)) and [Kokoro-82M](https://huggingface.co/hexgrad/Kokoro-82M) by hexgrad (Apache 2.0).
+
+## Feedback & Issues
+Please open an [Issue](https://github.com/netzilla1130/zeergen-releases/issues) with your version info and steps to reproduce.
 
 ---
-**本产品由乐斯拉工作室开发 · Originally developed by Netzilla Studio**
+**本产品由乐斯拉工作室开发 · Originally developed by Netzilla Studio**  
+https://netzillastudio.com/zeergen/
